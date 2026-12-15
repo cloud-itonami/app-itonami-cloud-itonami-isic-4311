@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-431-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic4311",
+  "ontologySha256": "a0590d2497479392c40ea01f685abc4e7bcb0549fe828af9f746c4528d9f6826",
+  "ontologyMetadataSha256": "08c6bd5545f9873bdbbae2f8b87c69505e4b4eee4d8e6aa720f91f0bfe8ddc0d",
+  "sdkTreeSha256": "fbc8592d9209b34e1100f010f0d4cada47d9549904fe9a6c5ac53e4c27ee1429",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "c62b4f0c8b6ff8e99a459159d52bd1e31a892566283ad7e2bf123eb5cdacd76e"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "4e7e1cae89bcb7f935d3b9cb2d82f066062f832a82873671b543fa68319c7026"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "55f8e223290c429120c681214574bc9533b84011f34f04fed7338e624da407b9"
+    },
+    {
+      "path": "sdk/ontology/actions/advanceDemolitionPhase.ts",
+      "sha256": "e3262cddbba47beece71b080532fb8d22506e199b05840f7c91bb1ca39c7cc8e"
+    },
+    {
+      "path": "sdk/ontology/actions/completeHazmatSurvey.ts",
+      "sha256": "f707d40e97c886b912bbeeca44d6f9eb062c33d8df337da6e5862da2eabca9f1"
+    },
+    {
+      "path": "sdk/ontology/actions/dispatchOperatorNotification.ts",
+      "sha256": "0193c978432691fec503cb74f62731fddb8cf12af5a7b7838c647c573f395503"
+    },
+    {
+      "path": "sdk/ontology/actions/reviewGovernorDecision.ts",
+      "sha256": "09e6111faf7f836cdde20f048a0b5c5f530c33d4d1c2b3489b741d6c244bc261"
+    },
+    {
+      "path": "sdk/ontology/actions/submitDemolitionProposal.ts",
+      "sha256": "466645db1dfe5c40824ae46d4ded71eef19e09cd68e72acc9cd8cd09870a8a88"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "06ecb482f850a625f5ff5ad013da56b8555810e00d4f4b8d4ed42e29707f5b58"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "fb22d77d36e593482f2f92eedd09b0c30e5e74f8c415d04da787bd30a12ee734"
+    },
+    {
+      "path": "sdk/ontology/objects/DemolitionGovernorDecision.ts",
+      "sha256": "fd8862170d6cfa7aad4efa3dbb188cc009927f6d69e8210cb169d188504ff7a3"
+    },
+    {
+      "path": "sdk/ontology/objects/DemolitionPhase.ts",
+      "sha256": "e34d09a8dbfdd5eee3fb44305331e752d7d7f05e374504c09b70bbce85b28421"
+    },
+    {
+      "path": "sdk/ontology/objects/DemolitionProject.ts",
+      "sha256": "f563fda95ce0b1812107edd2127b28e58e84102b3d21699aecbb89d5e77338fa"
+    },
+    {
+      "path": "sdk/ontology/objects/DemolitionProposal.ts",
+      "sha256": "4ee3ea7522c816a741ed26deaa99e9898c2e28b1a5d10760fc2caa0aef1ed2ef"
+    },
+    {
+      "path": "sdk/ontology/objects/HazmatSurvey.ts",
+      "sha256": "7476559073fd6a2b28e3baa5a664cb0db1d3cac559ef0735f3a4bed24a97c2b8"
+    },
+    {
+      "path": "sdk/ontology/objects/OperatorNotification.ts",
+      "sha256": "2f3c81ad6f117af3076fdb9ac9e15a017457aeb78f282aecc9ca405111e4c022"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
