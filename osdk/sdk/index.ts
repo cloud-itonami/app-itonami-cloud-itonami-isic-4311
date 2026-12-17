@@ -1,22 +1,16 @@
-export {
-  advanceDemolitionPhase,
-  completeHazmatSurvey,
-  dispatchOperatorNotification,
-  reviewGovernorDecision,
-  submitDemolitionProposal,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  DemolitionGovernorDecision,
-  DemolitionPhase,
-  DemolitionProject,
-  DemolitionProposal,
-  HazmatSurvey,
-  OperatorNotification,
+  RepositoryAnchor,
+  Isic4311ConceptNode,
+  Isic4311CrosswalkEdge,
+  Isic4311Receipt,
+  Isic4311SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
