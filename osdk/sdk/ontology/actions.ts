@@ -1,5 +1,3 @@
-export { advanceDemolitionPhase } from './actions/advanceDemolitionPhase.js';
-export { completeHazmatSurvey } from './actions/completeHazmatSurvey.js';
-export { dispatchOperatorNotification } from './actions/dispatchOperatorNotification.js';
-export { reviewGovernorDecision } from './actions/reviewGovernorDecision.js';
-export { submitDemolitionProposal } from './actions/submitDemolitionProposal.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
